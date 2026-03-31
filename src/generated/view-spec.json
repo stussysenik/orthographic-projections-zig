@@ -1,0 +1,26 @@
+{
+  "standards": {
+    "third-angle": {
+      "label": "Third-angle",
+      "convention": "ASME",
+      "note": "Top sits above front. Right view sits to the right of front.",
+      "views": [
+        { "id": "iso", "title": "Axonometric", "row": 1, "column": 1 },
+        { "id": "top", "title": "Top", "row": 1, "column": 2 },
+        { "id": "front", "title": "Front", "row": 2, "column": 2 },
+        { "id": "right", "title": "Right", "row": 2, "column": 3 }
+      ]
+    },
+    "first-angle": {
+      "label": "First-angle",
+      "convention": "ISO",
+      "note": "Top sits below front. Right view shifts to the left of front.",
+      "views": [
+        { "id": "right", "title": "Right", "row": 1, "column": 1 },
+        { "id": "front", "title": "Front", "row": 1, "column": 2 },
+        { "id": "iso", "title": "Axonometric", "row": 2, "column": 1 },
+        { "id": "top", "title": "Top", "row": 2, "column": 2 }
+      ]
+    }
+  }
+}
